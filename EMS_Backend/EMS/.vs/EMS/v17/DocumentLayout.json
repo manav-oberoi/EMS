@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\data\\dataseedhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\data\\dataseedhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\entity\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\entity\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\ems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\ems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\ems.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\ems.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\migrations\\20250720162253_initload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\migrations\\20250720162253_initload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\migrations\\20250731174616_add department table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\migrations\\20250731174616_add department table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|d:\\asp.net core\\ems\\ems_backend\\ems\\ems\\migrations\\20250816132638_add field in emp table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85BD57D7-B45C-451B-9900-E22DF54EC4B1}|EMS\\EMS.csproj|solutionrelative:ems\\migrations\\20250816132638_add field in emp table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "EMS\\Repository\\Repository.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Repository\\Repository.cs",
+              "RelativeToolTip": "EMS\\Repository\\Repository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwCgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:56:10.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Entity\\Employee.cs",
+              "RelativeDocumentMoniker": "EMS\\Entity\\Employee.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Entity\\Employee.cs",
+              "RelativeToolTip": "EMS\\Entity\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:51:42.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:50:53.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Entity\\Department.cs",
+              "RelativeDocumentMoniker": "EMS\\Entity\\Department.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Entity\\Department.cs",
+              "RelativeToolTip": "EMS\\Entity\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:43:53.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataSeedHelper.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Data\\DataSeedHelper.cs",
+              "RelativeDocumentMoniker": "EMS\\Data\\DataSeedHelper.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Data\\DataSeedHelper.cs",
+              "RelativeToolTip": "EMS\\Data\\DataSeedHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T16:15:30.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA5wCgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T12:02:17.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Program.cs",
+              "RelativeDocumentMoniker": "EMS\\Program.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Program.cs",
+              "RelativeToolTip": "EMS\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T12:05:05.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\appsettings.json",
+              "RelativeDocumentMoniker": "EMS\\appsettings.json",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\appsettings.json",
+              "RelativeToolTip": "EMS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-20T14:57:42.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "EMS\\Repository\\IRepository.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Repository\\IRepository.cs",
+              "RelativeToolTip": "EMS\\Repository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:50:52.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20250816132638_add field in emp table.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Migrations\\20250816132638_add field in emp table.cs",
+              "RelativeDocumentMoniker": "EMS\\Migrations\\20250816132638_add field in emp table.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Migrations\\20250816132638_add field in emp table.cs",
+              "RelativeToolTip": "EMS\\Migrations\\20250816132638_add field in emp table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:26:39.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250731174616_Add Department Table.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Migrations\\20250731174616_Add Department Table.cs",
+              "RelativeDocumentMoniker": "EMS\\Migrations\\20250731174616_Add Department Table.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Migrations\\20250731174616_Add Department Table.cs",
+              "RelativeToolTip": "EMS\\Migrations\\20250731174616_Add Department Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:46:17.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EMS.csproj",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\EMS.csproj",
+              "RelativeDocumentMoniker": "EMS\\EMS.csproj",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\EMS.csproj",
+              "RelativeToolTip": "EMS\\EMS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-20T14:46:21.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EMS\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EMS\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:47:15.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250720162253_initLoad.cs",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Migrations\\20250720162253_initLoad.cs",
+              "RelativeDocumentMoniker": "EMS\\Migrations\\20250720162253_initLoad.cs",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\Migrations\\20250720162253_initLoad.cs",
+              "RelativeToolTip": "EMS\\Migrations\\20250720162253_initLoad.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T16:22:53.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EMS.http",
+              "DocumentMoniker": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\EMS.http",
+              "RelativeDocumentMoniker": "EMS\\EMS.http",
+              "ToolTip": "D:\\ASP.Net Core\\EMS\\EMS_Backend\\EMS\\EMS\\EMS.http",
+              "RelativeToolTip": "EMS\\EMS.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-20T11:59:31.192Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

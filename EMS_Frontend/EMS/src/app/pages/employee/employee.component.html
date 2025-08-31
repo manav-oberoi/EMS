@@ -1,0 +1,9 @@
+<div class="p-8">
+  <div class="flex justify-between mb-4">
+    <h4 class="text-xl font-semibold">Employee List</h4>
+    <button mat-flat-button class="bg-green-500!" (click)="add()">Add</button>
+  </div>
+  <app-table [data]="employeeList" [displayedColumns]="showCols" 
+  (onEdit)="edit($event)"
+  (onDelete)="delete($event)"></app-table>
+</div>
